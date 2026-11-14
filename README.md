@@ -1,68 +1,103 @@
-# Hi, I'm Kaushik Rajagiri 👋
+<div align="center">
 
-### AI Engineer | Generative AI | Agentic AI | RAG
+# Hi 👋, I'm Kaushik Rajagiri
 
-I build and deploy AI applications that combine **LLMs, agents, retrieval, tool calling, APIs, databases, authentication, and observability**.
+### 🚀 AI Engineer | Generative AI | Agentic AI | RAG
 
-My current focus is **AI Engineering × Computer Networks × Security**, with an emphasis on practical, production-oriented GenAI systems.
+🤖 Building practical AI applications  
+⚙️ Exploring agents, backend systems, and production engineering  
+🌱 Learning by building, experimenting, and solving real problems
 
-##  Featured Projects
+</div>
 
-###  OpenForge AI
-AI-powered open-source contribution platform that analyzes GitHub profiles and repositories, matches issues to developer skills, explains codebases with repository-grounded RAG, mentors contributors, and assesses pull-request readiness.
+## 👨‍💻 About Me
 
-🔗 [Repository](https://github.com/krk-90/OpenForge-AI) · [Live Demo](https://openforge-ai-wbjh.onrender.com)
+- 🎓 AI/ML undergraduate interested in building useful software
+- 🤖 Focused on Generative AI, LLM applications, RAG, and AI agents
+- 🛠️ Building projects that connect AI models with APIs, tools, and databases
+- 💡 Interested in turning real-world problems into working products
+- 🔐 Exploring how to build reliable and security-aware AI systems
+- 🤝 Open to freelance projects, collaborations, and internship opportunities
 
-**Online evaluation snapshot (October 14, 2026):** 8 of 9 checks passed (88.89%) over 61.33 seconds. The documentation endpoint returned HTTP 502 and remains a known issue. The run also verified session listing and saved chat history; it did not measure RAG answer quality, security robustness, or load performance.
+## 🛠️ Tech Stack
 
-###  Personal Assistant
-Multi-agent AI assistant built with **LangGraph, MCP, RAG, FastAPI, Groq, Supabase, Mem0 and LangSmith**.
+### Programming & Backend
 
-🔗 [Repository](https://github.com/krk-90/PERSONAL-ASSISTANT) · [Live Demo](https://personal-assistant-4ogi.onrender.com)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
 
-###  Clocket AI
-AI-powered developer onboarding assistant that analyzes GitHub repositories, explains architecture, generates setup guidance, suggests starter tasks, and supports repository-grounded Q&A.
+### AI & Machine Learning
 
-🔗 [Repository](https://github.com/krk-90/CLOCKET-AI) · [Live Demo](https://clocket-ai.onrender.com)
+![Generative AI](https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-2D6A4F?style=for-the-badge)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-444444?style=for-the-badge)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-###  Network Debugger Agent
-AI network troubleshooting system using **Agentic RAG, LangGraph, MCP diagnostic tools, FastAPI and real network checks**.
+### Frontend
 
-🔗 [Repository](https://github.com/krk-90/Network-Debugger-Agent-powered-by-agentic-RAG)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-##  Tech Stack
+### Databases & Infrastructure
 
-**AI / GenAI**
-- Generative AI · LLM Applications · RAG · Hybrid RAG
-- Agentic AI · AI Agents · LangChain · LangGraph · MCP
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Chroma](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Backend / Data**
-- Python · FastAPI · PostgreSQL · Supabase · pgvector
-- Chroma · REST APIs · Authentication · RLS
-
-**Infrastructure / Tools**
-- Docker · Render · Git · GitHub · LangSmith
-- React · Vite · Linux
-
-##  Currently Learning
+## 🌱 Currently Learning
 
 - Data Structures & Algorithms
-- Operating Systems
-- Databases
-- Computer Networks
-- System Design
-- Production AI Engineering
+- System Design and software architecture
+- Cloud deployment, Docker, and application monitoring
+- AI evaluation, reliability, and security
+- Writing maintainable code and building independently
 
-##  What I'm Interested In
+## 🚀 Featured Projects
 
-- AI / GenAI Engineering
-- Agentic AI systems
-- RAG and retrieval systems
-- AI developer tools
-- MCP-based applications
-- AI × Computer Networks
-- Security-aware AI systems
+### 🤝 [OpenForge AI](https://github.com/krk-90/OpenForge-AI)
+An AI-powered open-source contribution assistant. It analyzes GitHub profiles and repositories, matches issues to developer skills, explains codebases with repository-grounded RAG, and helps assess pull-request readiness.
 
-## 🤝 Open To
+[Live Demo](https://openforge-ai-wbjh.onrender.com)
 
-**AI/ML and Generative AI engineering internship opportunities.**
+### 🧠 [Personal Assistant](https://github.com/krk-90/PERSONAL-ASSISTANT)
+A multi-agent assistant built with LangGraph, MCP, RAG, FastAPI, Groq, Supabase, and LangSmith.
+
+[Live Demo](https://personal-assistant-4ogi.onrender.com)
+
+### 🔍 [CLOCKET AI](https://github.com/krk-90/CLOCKET-AI)
+An AI-powered developer onboarding assistant that explores GitHub repositories, explains project structure, generates setup guidance, and answers repository-specific questions.
+
+[Live Demo](https://clocket-ai.onrender.com)
+
+### 🌐 [Network Debugger Agent](https://github.com/krk-90/Network-Debugger-Agent-powered-by-agentic-RAG)
+An agentic network troubleshooting project combining diagnostic tools, retrieval, and AI-guided explanations.
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+![Kaushik's GitHub stats](https://github-readme-stats.vercel.app/api?username=krk-90&show_icons=true&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=krk-90&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krk-90&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+## 🌐 Connect With Me
+
+- 💻 GitHub: [github.com/krk-90](https://github.com/krk-90)
+- 🌍 Portfolio: [View my portfolio](https://krk-90.github.io/kaushik-portfolio/)
+
+I'm open to freelance website development, AI projects, collaborations, and learning opportunities.
+
+---
+
+⭐ Thanks for visiting! Feel free to explore my repositories and connect.
