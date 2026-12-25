@@ -80,6 +80,8 @@ Building reliable AI systems and developer tools, while deepening my understandi
 
 ![GitHub streak](https://streak-stats.demolab.com?user=krk-90&theme=tokyonight&hide_border=true)
 
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krk-90&layout=compact&theme=tokyonight&hide_border=true)
+
 </div>
 
 ## Connect
