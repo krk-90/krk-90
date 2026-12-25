@@ -27,7 +27,6 @@ Building reliable AI systems and developer tools, while deepening my understandi
 | [AI Vulnerability Triage Benchmark](https://github.com/krk-90/AI-Vulnerability-Triage-Benchmark) | Exploring evaluation of AI-assisted vulnerability triage. |
 | [CLOCKET AI](https://github.com/krk-90/CLOCKET-AI) | Repository onboarding and codebase understanding assistant. [Live demo](https://clocket-ai.onrender.com) |
 | [Netscope AI](https://github.com/krk-90/Netscope-ai) | Network troubleshooting and diagnostic assistance. |
-| [KitchenOS](https://github.com/krk-90/KITCHEN-OS) | Household kitchen inventory and expiry management product. |
 
 ## Engineering toolkit
 
