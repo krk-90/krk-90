@@ -34,23 +34,33 @@ Building reliable AI systems and developer tools, while deepening my understandi
 **Languages & backend**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
 
-**AI & ML**
+**AI, ML & LLM engineering**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-2D6A4F?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-444444?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-6A5ACD?style=flat-square)
 
-**Web & infrastructure**
+**AI security & evaluation**
+
+![Prompt Injection Defense](https://img.shields.io/badge/Prompt_Injection_Defense-8B3A3A?style=flat-square)
+![RAG Security](https://img.shields.io/badge/RAG_Security-8B3A3A?style=flat-square)
+![AI Evaluation](https://img.shields.io/badge/AI_Evaluation-8B3A3A?style=flat-square)
+
+**Web, data & infrastructure**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-316192?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
