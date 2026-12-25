@@ -1,103 +1,80 @@
 <div align="center">
 
-# Hi 👋, I'm Kaushik Rajagiri
+# Hi, I'm Kaushik Rajagiri 👋
 
-### 🚀 AI Engineer | Generative AI | Agentic AI | RAG
+**AI Engineer · AI Security Engineering · Backend & Cloud Systems**
 
-🤖 Building practical AI applications  
-⚙️ Exploring agents, backend systems, and production engineering  
-🌱 Learning by building, experimenting, and solving real problems
+Building reliable AI systems and developer tools, while deepening my understanding of LLMs, security and software engineering.
+
+[Portfolio](https://krk-90.github.io/kaushik-portfolio/) · [GitHub](https://github.com/krk-90)
 
 </div>
 
-## 👨‍💻 About Me
+## About me
 
-- 🎓 AI/ML undergraduate interested in building useful software
-- 🤖 Focused on Generative AI, LLM applications, RAG, and AI agents
-- 🛠️ Building projects that connect AI models with APIs, tools, and databases
-- 💡 Interested in turning real-world problems into working products
-- 🔐 Exploring how to build reliable and security-aware AI systems
-- 🤝 Open to freelance projects, collaborations, and internship opportunities
+- AI/ML undergraduate focused on practical engineering and real-world systems.
+- Building with LLMs, retrieval, agent workflows and tool integrations.
+- Exploring AI security, evaluation, cloud infrastructure and system design.
+- Interested in internships, open-source collaboration and freelance work.
 
-## 🛠️ Tech Stack
+## Featured projects
 
-### Programming & Backend
+| Project | What it does |
+| --- | --- |
+| [OpenForge AI](https://github.com/krk-90/OpenForge-AI) | Open-source contribution assistant for issue matching, repository understanding and PR readiness. [Live demo](https://openforge-ai-wbjh.onrender.com) |
+| [RAG Security Lab](https://github.com/krk-90/RAG-security-lab) | Hands-on exploration of secure RAG, prompt injection defenses and document access controls. |
+| [Neo-EL-Graph](https://github.com/krk-90/Neo-EL-Graph) | Vulnerability intelligence and AI-assisted investigation using structured security data. |
+| [AI Vulnerability Triage Benchmark](https://github.com/krk-90/AI-Vulnerability-Triage-Benchmark) | Exploring evaluation of AI-assisted vulnerability triage. |
+| [CLOCKET AI](https://github.com/krk-90/CLOCKET-AI) | Repository onboarding and codebase understanding assistant. [Live demo](https://clocket-ai.onrender.com) |
+| [Netscope AI](https://github.com/krk-90/Netscope-ai) | Network troubleshooting and diagnostic assistance. |
+| [KitchenOS](https://github.com/krk-90/KITCHEN-OS) | Household kitchen inventory and expiry management product. |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
+## Engineering toolkit
 
-### AI & Machine Learning
+**Languages & backend**
 
-![Generative AI](https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-2D6A4F?style=for-the-badge)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-444444?style=for-the-badge)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
 
-### Frontend
+**AI & ML**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangGraph](https://img.shields.io/badge/LangGraph-2D6A4F?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-444444?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=flat-square)
 
-### Databases & Infrastructure
+**Web & infrastructure**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Chroma](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🌱 Currently Learning
+## Currently exploring
 
-- Data Structures & Algorithms
-- System Design and software architecture
-- Cloud deployment, Docker, and application monitoring
-- AI evaluation, reliability, and security
-- Writing maintainable code and building independently
+- LLM fundamentals, fine-tuning and evaluation
+- AI security and reliable retrieval systems
+- Computer science fundamentals, DSA and system design
+- Cloud infrastructure, deployment and observability
 
-## 🚀 Featured Projects
-
-### 🤝 [OpenForge AI](https://github.com/krk-90/OpenForge-AI)
-An AI-powered open-source contribution assistant. It analyzes GitHub profiles and repositories, matches issues to developer skills, explains codebases with repository-grounded RAG, and helps assess pull-request readiness.
-
-[Live Demo](https://openforge-ai-wbjh.onrender.com)
-
-### 🧠 [Personal Assistant](https://github.com/krk-90/PERSONAL-ASSISTANT)
-A multi-agent assistant built with LangGraph, MCP, RAG, FastAPI, Groq, Supabase, and LangSmith.
-
-[Live Demo](https://personal-assistant-4ogi.onrender.com)
-
-### 🔍 [CLOCKET AI](https://github.com/krk-90/CLOCKET-AI)
-An AI-powered developer onboarding assistant that explores GitHub repositories, explains project structure, generates setup guidance, and answers repository-specific questions.
-
-[Live Demo](https://clocket-ai.onrender.com)
-
-### 🌐 [Network Debugger Agent](https://github.com/krk-90/Network-Debugger-Agent-powered-by-agentic-RAG)
-An agentic network troubleshooting project combining diagnostic tools, retrieval, and AI-guided explanations.
-
-## 📈 GitHub Stats
+## GitHub activity
 
 <div align="center">
 
-![Kaushik's GitHub stats](https://github-readme-stats.vercel.app/api?username=krk-90&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=krk-90&show_icons=true&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=krk-90&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krk-90&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com?user=krk-90&theme=tokyonight&hide_border=true)
 
 </div>
 
-## 🌐 Connect With Me
+## Connect
 
-- 💻 GitHub: [github.com/krk-90](https://github.com/krk-90)
-- 🌍 Portfolio: [View my portfolio](https://krk-90.github.io/kaushik-portfolio/)
+- [Portfolio](https://krk-90.github.io/kaushik-portfolio/)
+- [GitHub](https://github.com/krk-90)
 
-I'm open to freelance website development, AI projects, collaborations, and learning opportunities.
-
----
-
-⭐ Thanks for visiting! Feel free to explore my repositories and connect.
+Open to internships, collaborations and meaningful engineering projects.
